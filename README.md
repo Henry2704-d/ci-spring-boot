@@ -1,3 +1,11 @@
+# Integrantes
+- Gregory Jiménez
+- Steven Brazales
+- Lucas Karlsson
+- Henry Olmedo
+- Guillermo Vaca
+- David Jacome
+
 # Integración continua con Spring Boot
 
 [![CI Spring Boot](https://github.com/Henry2704-d/ci-spring-boot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Henry2704-d/ci-spring-boot/actions/workflows/ci.yml)
